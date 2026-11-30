@@ -12,6 +12,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/KaadzOS/KaadzOS/actions/workflows/build.yml"><img src="https://github.com/KaadzOS/KaadzOS/actions/workflows/build.yml/badge.svg" alt="Build ISO"></a>
+  <a href="https://github.com/KaadzOS/KaadzOS/actions/workflows/site.yml"><img src="https://github.com/KaadzOS/KaadzOS/actions/workflows/site.yml/badge.svg" alt="Deploy site"></a>
+</p>
+
+<p align="center">
   <a href="https://kaadzos.pages.dev">Website</a> &nbsp;·&nbsp;
   <a href="https://kaadzos.pages.dev/docs/">Manual</a> &nbsp;·&nbsp;
   <a href="https://github.com/KaadzOS/KaadzOS/releases/latest">Download</a> &nbsp;·&nbsp;
